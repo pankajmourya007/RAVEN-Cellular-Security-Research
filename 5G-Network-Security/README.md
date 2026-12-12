@@ -19,7 +19,8 @@ Information about call records, subscriber identity, location, and lawful interc
 
 ## Current status
 
-- [x] Project structure created.
-- [x] Lesson 01: Introduction to 5G.
-- [x] Lesson 02: 5G and 4G LTE comparison.
-- [ ] Remaining lessons: see [COURSE-ROADMAP.md](COURSE-ROADMAP.md).
+Complete: all 65 lessons across the 12 base modules and the 10 labs are
+written, plus the roadmap, glossary and reference list. The mentor research
+track in `13-Mentor-Research-Track/` extends the course with a researcher
+workflow on top of it. Lesson-by-lesson state is recorded in
+[COURSE-ROADMAP.md](COURSE-ROADMAP.md).

@@ -1,0 +1,14 @@
+# Normalize line endings for all text files in the repository.
+# Markdown lessons and source files are stored with LF; Windows checkouts
+# can keep CRLF locally without showing every file as modified.
+* text=auto eol=lf
+
+# Binary file types must never be normalized.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.sqlite3 binary
+*.pcap binary

@@ -1,3 +1,31 @@
+# Early beginner drafts, superseded by the course material in
+# 5G-Network-Security/, 5G-RAVEN/ and IMSI-RAVEN/. Kept locally, not published.
 /5G_Network_Security_Lesson_01.md
 /lesson-02-sim-imsi-supi-suci.md
 /Resolution.md
+
+# Nested independent repository: it has its own GitHub remote and history.
+# The course files around it stay in the monorepo; only its Git data is excluded.
+/5G-Network-Security/.git/
+
+# Python build and cache artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local research databases and exported data
+*.sqlite3
+*.sqlite3-journal
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
